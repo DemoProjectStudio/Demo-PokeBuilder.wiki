@@ -1,4 +1,4 @@
-## LANG
+# LANG
 
 This file defines the text and messages that the Pokebuilder system uses in the game's interface. This is where titles, error messages, and descriptions that players will see while using Pokebuilder to modify their Pokémon are set up.
 
@@ -8,7 +8,7 @@ This file defines the text and messages that the Pokebuilder system uses in the 
 | `insufficient_economy` | Message displayed when there are not enough tokens: `&aᴘᴏᴋᴇʙᴜɪʟᴅᴇʀ &cɪɴꜱᴜꜰꜰɪᴄɪᴇɴᴛ ᴛᴏᴋᴇɴꜱ` |
 | `title_ivs`          | Title of the IVs modification section: `&3&lᴍᴏᴅɪꜰɪᴄᴀᴛɪᴏɴ ɪᴠꜱ` |
 
-## PRICES
+# PRICES
 
 This file defines the prices for different actions that can be performed with Pokebuilder, such as breeding Pokémon, nature modifications, and IV changes. Prices may vary between normal and legendary Pokémon.
 
