@@ -18,3 +18,5 @@ This plugin allows you to customize various aspects of your Pokémon in detail. 
 | `LEVEL`   | Modifies the level of your Pokémon. You can select multiple levels for player convenience. |
 | `LEGENDARY` | Sets separate prices for legendary Pokémon.         |
 
+
+
